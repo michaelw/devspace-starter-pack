@@ -175,7 +175,7 @@ profiles:
             chart:
               name: base
               version: ${ISTIO_CHART_VERSION}
-              repo: https://istio-release.storage.googleapis.com/charts
+              repo: https://blob.istio.io/istio-release/charts
 
         istiod:
           namespace: istio-system
@@ -183,7 +183,7 @@ profiles:
             chart:
               name: istiod
               version: ${ISTIO_CHART_VERSION}
-              repo: https://istio-release.storage.googleapis.com/charts
+              repo: https://blob.istio.io/istio-release/charts
             values:
               meshConfig:
                 enablePrometheusMerge: true
@@ -228,7 +228,7 @@ profiles:
             chart:
               name: gateway
               version: ${ISTIO_CHART_VERSION}
-              repo: https://istio-release.storage.googleapis.com/charts
+              repo: https://blob.istio.io/istio-release/charts
             values:
               service:
                 type: LoadBalancer

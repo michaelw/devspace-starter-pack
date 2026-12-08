@@ -38,7 +38,7 @@ jobs:
             | tar -xz -C "${RUNNER_TEMP}"
           mv "${RUNNER_TEMP}/linux-amd64/helm" "${RUNNER_TEMP}/bin/helm"
 
-          helm plugin install https://github.com/helm-unittest/helm-unittest
+          "${RUNNER_TEMP}/bin/helm" plugin install https://github.com/helm-unittest/helm-unittest
 
       - name: Run pre-commit hooks
         run: |
